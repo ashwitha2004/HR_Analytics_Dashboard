@@ -1,53 +1,66 @@
-# HR_Analytics_Dashboard
+# 📊 HR Analytics Dashboard
 
-Project Overview<br>
-The HR Analytics Dashboard is an interactive Tableau visualization designed to help HR teams and management make data-driven decisions by providing insights into employee demographics, attrition, job satisfaction, and performance metrics. This project aims to highlight key patterns and trends to support workforce planning and improve employee retention strategies.<br>
+## 📌 Project Overview
+The **HR Analytics Dashboard** is an interactive **Tableau** visualization designed to support **data-driven HR decision-making**. It provides actionable insights into **employee demographics, attrition trends, job satisfaction, and performance metrics**, enabling HR teams to improve workforce planning and employee retention strategies.
 
-<h1>Features</h1>
+This project focuses on identifying key patterns and correlations that impact employee turnover and organizational performance.
 
- Attrition Analysis: Understand which departments or job roles have the highest turnover rates.<br>
+---
 
- Demographics Breakdown: Analyze employee distribution based on age, gender, education, and marital status.<br>
+## 🚀 Features
 
- Department-wise Insights: Drill down into HR metrics by department or job role.<br>
+- **Attrition Analysis**  
+  Identify departments and job roles with the highest employee turnover.
 
- Performance & Satisfaction: Correlate performance ratings with job satisfaction, overtime, and work-life balance.<br>
+- **Demographics Breakdown**  
+  Analyze workforce distribution by age, gender, education level, and marital status.
 
- Interactive Filters: Slice the data by department, education field, gender, etc.
+- **Department-Wise Insights**  
+  Drill down into HR metrics across departments and job roles.
 
-<h1> Tools & Technologies</h1>
+- **Performance & Satisfaction Analysis**  
+  Correlate performance ratings with job satisfaction, overtime, and work-life balance.
 
-Tableau: For data visualization and interactive dashboard creation<br>
+- **Interactive Filters**  
+  Slice and filter data by department, gender, education field, and other attributes.
 
-Excel / CSV (assumed): For storing and preprocessing the HR data<br>
+---
 
+## 🛠️ Tools & Technologies
 
-<h1> Key Insights </h1>
+- **Tableau** – Interactive dashboards and data visualization  
+- **Excel / CSV** – Data storage and preprocessing  
 
-Departments with lower satisfaction levels also show high attrition rates.<br>
+---
 
-Younger employees tend to switch jobs more frequently.<br>
+## 📈 Key Insights
 
-Overtime hours and low work-life balance scores strongly correlate with higher attrition.
+- Departments with **lower job satisfaction** show **higher attrition rates**.  
+- **Younger employees** tend to switch jobs more frequently.  
+- **Overtime hours and poor work-life balance** strongly correlate with higher attrition.  
 
+---
 
+## 🧭 How to Use
 
-<h1> How to Use</h1>
+1. Download and open the **HR Analytics Dashboard (.twbx)** file in **Tableau Desktop**.  
+2. Use the filters to explore insights by department, gender, and education.  
+3. Hover over charts to view detailed tooltips and metrics.  
+4. Use dashboard actions for deeper drill-down analysis.
 
-Open the HR Analytics Dashboard.twbx file using Tableau Desktop.<br>
+---
 
-Use the filters at the top to explore data by department, gender, and education.<br>
+## 🖼️ Dashboard Preview
 
-Hover over charts to view detailed tooltips and insights.<br>
+![HR Analytics Dashboard](https://github.com/user-attachments/assets/8e0222f6-0c03-42aa-a721-c402b0f77330)
 
-Use dashboard actions for deeper drill-down analysis.
+---
 
-<h2> Use Cases</h2>
+## 🎯 Use Cases
 
-HR Policy Optimization<br>
+- HR Policy Optimization  
+- Employee Retention Strategy  
+- Workforce Planning  
+- Performance & Engagement Analysis  
 
-Retention Strategy Development<br>
-
-Talent Acquisition Planning<br>
-
-Performance & Engagement Monitoring
+---
